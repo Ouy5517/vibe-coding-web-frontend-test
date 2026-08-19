@@ -61,4 +61,3 @@ src/styles.css       页面布局与响应式样式
 ## 部署
 
 这是一个标准 Vite 静态项目，可部署到 GitHub Pages、Vercel、Netlify 或任意静态文件服务器。项目已使用相对资源路径，可直接部署到 GitHub Pages 的仓库子路径。部署前请运行 `npm run build`。
-

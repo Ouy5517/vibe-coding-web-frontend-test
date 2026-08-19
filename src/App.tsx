@@ -1,4 +1,4 @@
-import { Play } from 'lucide-react';
+﻿import { Play } from 'lucide-react';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Logo } from './components/Logo';
 import { Reveal } from './components/Reveal';

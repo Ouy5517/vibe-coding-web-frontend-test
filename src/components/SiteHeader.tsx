@@ -1,4 +1,4 @@
-import { Menu, X } from 'lucide-react';
+﻿import { Menu, X } from 'lucide-react';
 import { useEffect } from 'react';
 import { Logo } from './Logo';
 import { navItems } from '../siteContent';
