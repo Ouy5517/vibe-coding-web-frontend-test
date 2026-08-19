@@ -1,0 +1,3 @@
+.app-shell:has(.video-poster:not(.is-hidden)) .video-background {
+  visibility: hidden;
+}

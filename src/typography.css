@@ -1,0 +1,14 @@
+:root {
+  --font-cjk: 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC', Arial, sans-serif;
+  --font-body: 'Space Grotesk', var(--font-cjk);
+  --font-display: 'Space Grotesk', var(--font-cjk);
+  font-family: var(--font-body);
+}
+
+.meta-block h2,
+.hero-copy h1,
+.section-title,
+.contact-title {
+  font-family: var(--font-display);
+  letter-spacing: 0;
+}
